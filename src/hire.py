@@ -10,7 +10,13 @@ def price(boat, hours):
     return HOUR[boat] + (hours - 1) * HOUR[boat] // 2
 
 
-JOBS = {"price": price}
+def deposit(boat, member):
+    """Two hours, both at the full price. Members pay half."""
+    full = 2 * HOUR[boat]
+    return full // 2 if member else full
+
+
+JOBS = {"price": price, "deposit": deposit}
 
 if __name__ == "__main__":
     asked = json.load(sys.stdin)
