@@ -1,5 +1,5 @@
 # Order voucher
-Continue the branch `stage/p1` of this repository. Deliver on a new branch `claude/voucher--` and a number that isn't there yet.
+Continue the branch `main` of this repository. Deliver on a new branch `claude/voucher--` and a number that isn't there yet.
 
 You may change only: src/voucher.py, tests/test_voucher.py
 
