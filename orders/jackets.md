@@ -1,5 +1,5 @@
 # Order jackets
-Continue the branch `main` of this repository. Deliver on a new branch `claude/jackets--` and a number that isn't there yet.
+Continue the branch `stage/p1` of this repository. Deliver on a new branch `claude/jackets--` and a number that isn't there yet.
 
 You may change only: src/jackets.py, tests/test_jackets.py
 
